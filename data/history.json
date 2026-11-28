@@ -1382,6 +1382,11 @@
         "price": 2025,
         "date": "2026-11-27",
         "previousPrice": 2025
+      },
+      {
+        "price": 2025,
+        "date": "2026-11-28",
+        "previousPrice": 3500
       }
     ],
     "10": [
@@ -2129,6 +2134,11 @@
         "price": 2025,
         "date": "2026-11-27",
         "previousPrice": 2025
+      },
+      {
+        "price": 2025,
+        "date": "2026-11-28",
+        "previousPrice": 4000
       }
     ],
     "12": [
@@ -3070,6 +3080,11 @@
         "price": 2026,
         "date": "2026-11-27",
         "previousPrice": 150
+      },
+      {
+        "price": 2026,
+        "date": "2026-11-28",
+        "previousPrice": null
       }
     ]
   },

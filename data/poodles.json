@@ -1,7 +1,7 @@
 {
   "version": 8,
   "lastUpdated": "2026-11-28",
-  "lastScraped": "2026-11-27",
+  "lastScraped": "2026-11-28",
   "poodles": [
     {
       "id": 5,
@@ -41,7 +41,7 @@
       "title": "Poodle Enano Apricot - Puppy Toy Peru",
       "subtitle": "Puppy Toy Peru · Los Olivos",
       "type": "venta",
-      "price": 3500,
+      "price": 2025,
       "color": "apricot",
       "size": "enano",
       "location": "Los Olivos, Lima",
@@ -69,7 +69,7 @@
       ],
       "penalties": [],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 110,
       "rank": 2,
       "contactStatus": "pendiente"
@@ -100,7 +100,7 @@
       ],
       "penalties": [],
       "addedAt": "2026-06-17",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 110,
       "rank": 3,
       "contactStatus": "pendiente"
@@ -138,7 +138,7 @@
         "precio_alto_sin_pedigree"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 105,
       "rank": 4,
       "contactStatus": "pendiente"
@@ -365,17 +365,47 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-13",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 100,
       "rank": 11,
       "contactStatus": "pendiente"
+    },
+    {
+      "id": 120,
+      "title": "POODLE TOY MARRON CHOCOLATE",
+      "subtitle": "Disponible en Puppy Toy Peru",
+      "type": "venta",
+      "price": 0,
+      "color": "marron",
+      "size": "miniatura",
+      "location": "Lima",
+      "contact": "puppy_toy_peru",
+      "wa": "",
+      "url": "https://puppytoyperuoficial.com/cachorros.html/#",
+      "source": "puppy_toy_peru",
+      "notes": "Disponible en Puppy Toy Peru",
+      "badges": [
+        "lima_verificado"
+      ],
+      "status": "consultar",
+      "qpvBase": 75,
+      "bonuses": [
+        "color_prioritario",
+        "tamano_ideal",
+        "criador_verificado"
+      ],
+      "penalties": [],
+      "addedAt": "2026-11-28",
+      "lastChecked": "2026-11-28",
+      "qpv": 95,
+      "rank": 12
     },
     {
       "id": 10,
       "title": "Poodle Enano Marron Chocolate - Puppy Toy Peru",
       "subtitle": "Puppy Toy Peru · Los Olivos",
       "type": "venta",
-      "price": 4000,
+      "price": 2025,
       "color": "marron",
       "size": "enano",
       "location": "Los Olivos, Lima",
@@ -405,9 +435,9 @@
         "precio_alto_sin_pedigree"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 90,
-      "rank": 12,
+      "rank": 13,
       "contactStatus": "pendiente"
     },
     {
@@ -441,9 +471,9 @@
         "sin_wa"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 85,
-      "rank": 13,
+      "rank": 14,
       "contactStatus": "pendiente"
     },
     {
@@ -474,9 +504,9 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-17",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 85,
-      "rank": 14,
+      "rank": 15,
       "contactStatus": "pendiente"
     },
     {
@@ -507,10 +537,42 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-17",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 85,
-      "rank": 15,
+      "rank": 16,
       "contactStatus": "pendiente"
+    },
+    {
+      "id": 125,
+      "title": "Central Pets Peru - Ver disponibilidad",
+      "subtitle": "Central Pets Peru · Consultar disponibilidad por WhatsApp",
+      "type": "venta",
+      "price": 0,
+      "color": "apricot",
+      "size": "miniatura",
+      "location": "Lima",
+      "contact": "central_pets",
+      "wa": "",
+      "url": "https://centralpetsperu.com/product/poodle-toy/",
+      "source": "central_pets",
+      "notes": "Central Pets Peru · Consultar disponibilidad por WhatsApp",
+      "badges": [
+        "lima_verificado"
+      ],
+      "status": "consultar",
+      "qpvBase": 75,
+      "bonuses": [
+        "color_prioritario",
+        "tamano_ideal",
+        "criador_verificado"
+      ],
+      "penalties": [
+        "enlace_generico"
+      ],
+      "addedAt": "2026-11-28",
+      "lastChecked": "2026-11-28",
+      "qpv": 85,
+      "rank": 17
     },
     {
       "id": 8,
@@ -542,9 +604,9 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 70,
-      "rank": 16,
+      "rank": 18,
       "contactStatus": "pendiente"
     },
     {
@@ -578,10 +640,42 @@
         "precio_alto_sin_pedigree"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-11-28",
       "qpv": 65,
-      "rank": 17,
+      "rank": 19,
       "contactStatus": "pendiente"
+    },
+    {
+      "id": 122,
+      "title": "POODLE ENANO ROJO",
+      "subtitle": "Disponible en Puppy Toy Peru (tienda)",
+      "type": "venta",
+      "price": 4500,
+      "color": "rojo",
+      "size": "enano",
+      "location": "Lima",
+      "contact": "puppy_toy_peru",
+      "wa": "",
+      "url": "https://puppytoyperu.com/producto/poodle-enano-rojo/",
+      "source": "puppy_toy_peru",
+      "notes": "Disponible en Puppy Toy Peru (tienda)",
+      "badges": [
+        "lima_verificado"
+      ],
+      "status": "consultar",
+      "qpvBase": 0,
+      "bonuses": [
+        "color_prioritario",
+        "tamano_ideal",
+        "criador_verificado"
+      ],
+      "penalties": [
+        "enlace_generico"
+      ],
+      "addedAt": "2026-11-28",
+      "lastChecked": "2026-11-28",
+      "qpv": 10,
+      "rank": 20
     }
   ]
 }
