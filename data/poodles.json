@@ -1,7 +1,7 @@
 {
   "version": 8,
-  "lastUpdated": "2026-12-06",
-  "lastScraped": "2026-12-06",
+  "lastUpdated": "2026-12-08",
+  "lastScraped": "2026-12-08",
   "poodles": [
     {
       "id": 5,
@@ -69,7 +69,7 @@
       ],
       "penalties": [],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 110,
       "rank": 2,
       "contactStatus": "pendiente"
@@ -100,7 +100,7 @@
       ],
       "penalties": [],
       "addedAt": "2026-06-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 110,
       "rank": 3,
       "contactStatus": "pendiente"
@@ -138,7 +138,7 @@
         "precio_alto_sin_pedigree"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 105,
       "rank": 4,
       "contactStatus": "pendiente"
@@ -365,7 +365,7 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-13",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 100,
       "rank": 11,
       "contactStatus": "pendiente"
@@ -396,7 +396,7 @@
       ],
       "penalties": [],
       "addedAt": "2026-11-28",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 95,
       "rank": 12
     },
@@ -435,7 +435,7 @@
         "precio_alto_sin_pedigree"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 90,
       "rank": 13,
       "contactStatus": "pendiente"
@@ -471,7 +471,7 @@
         "sin_wa"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 85,
       "rank": 14,
       "contactStatus": "pendiente"
@@ -504,7 +504,7 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 85,
       "rank": 15,
       "contactStatus": "pendiente"
@@ -537,7 +537,7 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 85,
       "rank": 16,
       "contactStatus": "pendiente"
@@ -570,7 +570,7 @@
         "enlace_generico"
       ],
       "addedAt": "2026-11-28",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 85,
       "rank": 17
     },
@@ -604,7 +604,7 @@
         "enlace_generico"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 70,
       "rank": 18,
       "contactStatus": "pendiente"
@@ -640,7 +640,7 @@
         "precio_alto_sin_pedigree"
       ],
       "addedAt": "2026-06-10",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 65,
       "rank": 19,
       "contactStatus": "pendiente"
@@ -673,7 +673,7 @@
         "enlace_generico"
       ],
       "addedAt": "2026-11-28",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-08",
       "qpv": 10,
       "rank": 20
     }
