@@ -3310,6 +3310,11 @@
         "price": 2026,
         "date": "2026-12-11",
         "previousPrice": null
+      },
+      {
+        "price": 2026,
+        "date": "2026-12-12",
+        "previousPrice": null
       }
     ]
   },
