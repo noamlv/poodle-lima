@@ -685,6 +685,11 @@
         "price": 2024,
         "date": "2026-12-11",
         "previousPrice": null
+      },
+      {
+        "price": 2024,
+        "date": "2026-12-13",
+        "previousPrice": null
       }
     ],
     "7": [
@@ -2431,6 +2436,11 @@
         "price": 1,
         "date": "2026-12-03",
         "previousPrice": null
+      },
+      {
+        "price": 4,
+        "date": "2026-12-13",
+        "previousPrice": null
       }
     ],
     "13": [
@@ -2542,6 +2552,11 @@
       {
         "price": 1,
         "date": "2026-12-03",
+        "previousPrice": null
+      },
+      {
+        "price": 4,
+        "date": "2026-12-13",
         "previousPrice": null
       }
     ],
@@ -3314,6 +3329,11 @@
       {
         "price": 2026,
         "date": "2026-12-12",
+        "previousPrice": null
+      },
+      {
+        "price": 2026,
+        "date": "2026-12-13",
         "previousPrice": null
       }
     ]
